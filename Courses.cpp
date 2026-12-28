@@ -2,6 +2,7 @@
 #include <vector>
 #include <string>
 #include "Courses.h"
+#include "functions.h"
 using namespace std;
 //definitons of the class functions
 
@@ -23,7 +24,7 @@ void Courses::display(){
 //function for the user to manually create a class during the program
 void Courses::addCourse(){
     cin.ignore();
-    system("clear");
+    clearScreen();
     cout << endl << endl << "Enter class title: " << endl;
     getline(cin, title);
     cout << endl << endl << "Enter class schedule: " << endl;

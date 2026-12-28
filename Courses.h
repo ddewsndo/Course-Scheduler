@@ -4,7 +4,7 @@
 #include <string>
 using namespace std;
 
-//declerations of the courses class with the variables and functions
+//declarations of the courses class with the variables and functions
 class Courses {
     public:
         Courses(string title = " ", string schedule = " ", int classSize = 0);

@@ -1,23 +1,9 @@
-#include "Courses.h"
-
 #include <iostream>
 #include <vector>
 #include <string>
 #include "functions.h"
 #include "Courses.h"
 using namespace std;
-
-
-/*
-This program is a course scheduling system that allows you to create a schedule from a preset
-selection of available classes, or create your own class to add to the schedule as well. The main idea
-is that there are two vectors, one is the available courses and the other is the user's scheduled
-courses. Each course is its own object with attribute variables such as the course name or the
-times it takes place. Each function passes around these two lists and edits them as the user
-desires. The user can add classes to their schedule, take classes back out of their schedule,
-create their own class to add, or completely delete a class from the available pool.
-*/
-
 
 
 //This is main.cpp with the initial declarations and function calls, functions.h has all the standard functions,
@@ -63,10 +49,10 @@ int main () {
 
 
 	//have the user sign in, then if its correct it will send user to the home page
-	system("clear");
+	clearScreen();
 	signInPage();
 	testUserPass(username, password);
-	system("clear");
+	clearScreen();
 
 	homePage(classList, userSchedule);
 
